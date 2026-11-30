@@ -101,7 +101,10 @@
         "https://share.google/qajN0V9ugbEEMkuzK",
         "https://www.instagram.com/elizabethvijanrealtor/",
         "https://www.linkedin.com/in/elizabethvijan"
-      ]
+      ],
+      "worksFor": {
+        "@id": "https://tackettteam.com/#organization"
+      }
     },
     {
       "@type": "Person",
@@ -112,8 +115,30 @@
       "jobTitle": "Real Estate Agent",
       "worksFor": {
         "@type": "Organization",
-        "name": "The Tackett Team, eXp Realty",
-        "url": "https://tackettteam.com/"
+        "@id": "https://tackettteam.com/#organization",
+        "name": "The Tackett Team",
+        "url": "https://tackettteam.com/",
+        "sameAs": [
+          "https://www.zillow.com/profile/TheTackettTeam",
+          "https://www.linkedin.com/company/rtthomegroup"
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "eXp Realty",
+          "url": "https://www.exprealty.com/"
+        },
+        "founder": {
+          "@type": "Person",
+          "@id": "https://tackettteam.com/agent/darren-tackett/#person",
+          "name": "Darren Tackett",
+          "url": "https://tackettteam.com/agent/darren-tackett/",
+          "jobTitle": "Founder",
+          "sameAs": [
+            "https://tackettteam.com/agent/darren-tackett/",
+            "https://www.linkedin.com/in/darren-tackett-9b538312",
+            "https://www.zillow.com/profile/TheTackettTeam"
+          ]
+        }
       },
       "workLocation": {
         "@type": "Place",
@@ -130,7 +155,14 @@
         "https://www.instagram.com/elizabethvijanrealtor/",
         "https://www.zillow.com/profile/elizabeth08094",
         "https://share.google/qajN0V9ugbEEMkuzK"
-      ]
+      ],
+      "colleague": {
+        "@type": "Person",
+        "@id": "https://tackettteam.com/agent/darren-tackett/#person",
+        "name": "Darren Tackett",
+        "url": "https://tackettteam.com/agent/darren-tackett/",
+        "jobTitle": "Founder, The Tackett Team"
+      }
     }
   ]
 }
@@ -501,7 +533,7 @@
     </div>
   </div>
   <div class="container footer-bottom">
-    <div>&copy; <span id="year"></span> Elizabeth Vijan, Tackett Team at eXp Realty. AZ License #SA708105000. All rights reserved.</div>
+    <div>&copy; <span id="year"></span> Elizabeth Vijan, The Tackett Team, led by Darren Tackett, at eXp Realty. AZ License #SA708105000. All rights reserved.</div>
     <div class="equal-housing">
       <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 2 10h3v10h5v-6h4v6h5V10h3z"/></svg>
       Equal Housing Opportunity
