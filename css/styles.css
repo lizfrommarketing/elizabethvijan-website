@@ -790,7 +790,9 @@ section.tiles { padding: 0; }
 .blog-optin-optional { text-transform: none; letter-spacing: 0; font-weight: 400; }
 .blog-optin-submit { grid-column: 1 / -1; }
 .blog-optin-submit .btn { width: auto; }
-.blog-optin .blog-optin-note { font-size: 0.8rem; color: var(--color-charcoal-70); margin: 0.9rem 0 0; }
+.blog-optin .blog-optin-status { grid-column: 1 / -1; font-size: 0.9rem; margin: 0.9rem 0 0; padding: 0.75rem 1rem; background: var(--color-white); border: 1px solid var(--color-gold); }
+.blog-optin .blog-optin-status.is-error { border-color: #b4453c; color: #8a2a2a; }
+.blog-optin .blog-optin-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 @media (max-width: 640px) {
      .blog-optin-form { grid-template-columns: 1fr; }
      .blog-optin-submit .btn { width: 100%; text-align: center; }
