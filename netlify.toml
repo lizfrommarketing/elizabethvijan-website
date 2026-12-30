@@ -1,0 +1,5 @@
+# The live site is served by GitHub Pages. This only affects the Netlify copy.
+# Skip Netlify production builds (merges to main) to save credits;
+# deploy previews and branch deploys still build.
+[build]
+  ignore = "if [ \"$CONTEXT\" = \"production\" ]; then echo 'Skipping Netlify production build'; exit 0; else exit 1; fi"
